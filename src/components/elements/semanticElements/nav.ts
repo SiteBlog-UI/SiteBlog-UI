@@ -1,4 +1,4 @@
-import { CreateElement } from "@/components/core/createElement";
+import { CreateElement } from "../../../components/core/createElement";
 
 
 export class Nav extends CreateElement<"nav"> {

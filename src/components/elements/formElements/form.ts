@@ -1,5 +1,5 @@
 import { CreateElement } from "../../core/createElement";
-import { Globals } from "@/components/helpers/types/globalTypes";
+import { Globals } from "../../../components/helpers/types/globalTypes";
 
 export class Form extends CreateElement<"form"> {
     constructor() {

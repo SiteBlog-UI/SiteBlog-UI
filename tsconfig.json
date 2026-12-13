@@ -23,12 +23,6 @@
     // --- Integración con Bundlers (Parcel) ---
     "noEmit": true,
     // --- Rutas (Opcional pero recomendado) ---
-    "baseUrl": ".",
-    "paths": {
-      "@/*": [
-        "src/*"
-      ]
-    },
     "skipLibCheck": true,
     "strictNullChecks": true
   },

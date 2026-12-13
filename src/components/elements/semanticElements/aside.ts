@@ -1,5 +1,5 @@
-import { CreateElement } from "@/components/core/createElement";
-import { Globals } from "@/components/helpers/types/globalTypes";
+import { CreateElement } from "../../../components/core/createElement";
+import { Globals } from "../../../components/helpers/types/globalTypes";
 
 export class Aside extends CreateElement<"aside"> {
     constructor() {

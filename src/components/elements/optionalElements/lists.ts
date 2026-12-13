@@ -8,10 +8,10 @@
  * @module
  */
 
-import { CreateElement } from "@/components/core/createElement";
+import { CreateElement } from "../../../components/core/createElement";
 import { Div } from "./div";
 import { Anchor } from "./anchor";
-import { Globals } from "@/components/helpers/types/globalTypes";
+import { Globals } from "../../../components/helpers/types/globalTypes";
 
 /**
  * @marcostonfor

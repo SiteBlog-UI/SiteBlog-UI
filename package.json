@@ -5,7 +5,7 @@
   "private": true,
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel public/index.html public/formAction.html public/probando.html --no-hmr --no-cache",
+    "start": "parcel public/index.html --no-hmr --no-cache",
     "build": "webpack --config webpack.config.mjs",
     "generate-docs": "typedoc --entryPointStrategy expand --out ./docs ./src",
     "test": "echo \"Error: no test specified\" && exit 1"

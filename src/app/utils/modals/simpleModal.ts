@@ -1,8 +1,7 @@
-
-import { Anchor } from "@/components/elements/optionalElements/anchor";
-import { Div } from "@/components/elements/optionalElements/div";
-import { Aside } from "@/components/elements/semanticElements/aside";
-import { Globals } from "@/components/helpers/types/globalTypes";
+import { Anchor } from "../../../components/elements/optionalElements/anchor";
+import { Div } from "../../../components/elements/optionalElements/div";
+import { Aside } from "../../../components/elements/semanticElements/aside";
+import { Globals } from "../../../components/helpers/types/globalTypes";
 
 /**
  * @marcostonfor
@@ -32,7 +31,7 @@ export class SimpleModal extends Aside {
      * @type {Anchor}
      */
     private targeter: Anchor;
-    /**
+    /** 
      * @marcostonfor
      * @description Está propiedad de la clase
      * es el elemento o caja en si, su contenído

@@ -1,5 +1,5 @@
-import { CreateElement } from "@/components/core/createElement";
-import { Globals } from "@/components/helpers/types/globalTypes";
+import { CreateElement } from "../../../components/core/createElement";
+// import { Globals } from "../../../components/helpers/types/globalTypes";
 
 export class Header extends CreateElement<"header"> {
     constructor() {
@@ -10,7 +10,7 @@ export class Header extends CreateElement<"header"> {
         return this.getElement();
     }
 
-    public setHeader(attr?: Globals) {
+/*     public setHeader(attr?: Globals) {
         if (attr) {
             if (attr.id) {
                 this.setAttributesTag("id", attr.id);
@@ -22,5 +22,5 @@ export class Header extends CreateElement<"header"> {
                 this.setAttributesTag("title", attr.title);
             }
         }
-    }
+    } */
 }

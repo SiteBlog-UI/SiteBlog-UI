@@ -1,4 +1,4 @@
-import { Globals } from '@/components/helpers/types/globalTypes';
+import { Globals } from '../../components/helpers/types/globalTypes';
 
 /**
  * @marcostonfor

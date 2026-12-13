@@ -1,29 +1,18 @@
-import { CreateElement } from "@/components/core/createElement";
-import { Globals } from "@/components/helpers/types/globalTypes";
+import { CreateElement } from "../../../components/core/createElement";
 
 export class Img extends CreateElement<"img"> {
     constructor(){
         super("img");
     }
 
-    public setImg(src: string, alt: string, attr: Globals){
+    public setImg(src: string, alt: string): any{
         if(src){
-            this.setAttributesTag("src", src);
+           return this.setAttributesTag("src", src);
         }
         if(alt){
-            this.setAttributesTag("alt", alt);
+           return this.setAttributesTag("alt", alt);
         }
-        if(attr){
-            if(attr.id){
-                this.setAttributesTag("id", attr.id);
-            }
-            if(attr.class){
-                this.setAttributesTag("class", attr.class);
-            }
-            if(attr.title){
-                this.setAttributesTag("title", attr.title);
-            }
-        }
+        
     }
 
     public getImg(){
